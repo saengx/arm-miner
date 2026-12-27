@@ -2663,12 +2663,12 @@ static void log_miner_startup(void)
 
     detect_cpu_topology();
     if (g_num_cpus > 0) {
-        applog(LOG_INFO, "CPU topology: %d cores (%d big + %d LITTLE)",
+        applog(LOG_INFO, "\033[32mCPU technology\033[0m: %d cores (%d big + %d LITTLE)",
                g_num_cpus, g_num_big_cores, g_num_little_cores);
     }
     miner_log_cpu_topology_debug();
 
-    applog(LOG_INFO, "Using algorithm: %s", algo_names[opt_algo]);
+    applog(LOG_INFO, "Using algorithm:\033[32m %s\033[0m", algo_names[opt_algo]);
 }
 
 static bool allocate_mining_runtime_state(void)
