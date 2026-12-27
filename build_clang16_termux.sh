@@ -45,8 +45,8 @@ info "Free space: ~${FREE_GB} GB — OK"
 # ── Dependencies ──────────────────────────────────────────────────────────────
 
 info "Installing build dependencies..."
-pkg update -y
-pkg install -y cmake ninja python git wget xz-utils
+apt-get update -y
+apt-get install -y cmake ninja python git wget xz-utils
 
 # ── Download source ───────────────────────────────────────────────────────────
 
