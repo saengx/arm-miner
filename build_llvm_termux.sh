@@ -64,8 +64,8 @@ fi
 # ── Dependencies ──────────────────────────────────────────────────────────────
 
 info "Installing build dependencies..."
-pkg update -y || info "pkg update failed (stale mirror?) — continuing with cached index"
-pkg install -y --no-upgrade cmake ninja python git wget xz-utils
+apt-get update -y || info "pkg update failed (stale mirror?) — continuing with cached index"
+apt-get install -y --no-upgrade cmake ninja python git wget xz-utils
 
 # ── Download source ───────────────────────────────────────────────────────────
 
