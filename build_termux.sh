@@ -24,8 +24,8 @@ info "Installing build dependencies..."
 # Index refresh is best-effort — a stale mirror won't block the build if the
 # packages are already installed.  --no-upgrade prevents apt trying to fetch a
 # newer version that the mirror may not carry yet.
-pkg update -y || info "pkg update failed (stale mirror?) — continuing with cached index"
-pkg install -y --no-upgrade clang lld make cmake curl libjansson   # cmake: the RandomX sub-build
+apt-get update -y || info "pkg update failed (stale mirror?) — continuing with cached index"
+apt-get install -y --no-upgrade clang lld make cmake curl libjansson   # cmake: the RandomX sub-build
 
 # ── Resolve compiler ──────────────────────────────────────────────────────────
 #
