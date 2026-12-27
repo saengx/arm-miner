@@ -74,7 +74,7 @@ URL="${PRIMO_DOWNLOAD_URL:-$PRIMO_BASE_URL/$ASSET}"
 install_deps() {
     if [ "$IS_TERMUX" = 1 ]; then
         info "Installing runtime libraries (libcurl, libjansson)..."
-        pkg install -y --no-upgrade libcurl libjansson \
+        apt-get install -y --no-upgrade libcurl libjansson \
             || warn "pkg install failed — if the miner won't start, run: pkg install libcurl libjansson"
         return
     fi
