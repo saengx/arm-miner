@@ -162,7 +162,7 @@ class LogActivity : Activity() {
             packageManager.getPackageInfo(packageName, 0).versionName ?: "?"
         } catch (e: Exception) { "?" }
         val body = buildString {
-            append("Primo ARM Miner ").append(version)
+            append("ARM-Miner ").append(version)
             append(" — ").append(Build.MANUFACTURER).append(' ').append(Build.MODEL)
             append(", Android ").append(Build.VERSION.RELEASE).append("\n\n")
             append(lastClean.ifBlank { "(log empty)" })
