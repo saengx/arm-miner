@@ -1416,7 +1416,7 @@ static void miner_log_hashrate_report(const struct miner_hashrate_report *report
     char total_str[32];
     format_hashrate(report->total_hashrate, total_str, sizeof(total_str));
     if (pos < sizeof(line) - 1) {
-        int written = snprintf(line + pos, sizeof(line) - pos, " | Total: %s", total_str);
+        int written = snprintf(line + pos, sizeof(line) - pos, " | Total: \033[36m%s\033[0m🚀🚀", total_str);
         if (written >= 0) {
             if ((size_t)written >= sizeof(line) - pos)
                 pos = sizeof(line) - 1;
