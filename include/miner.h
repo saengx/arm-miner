@@ -32,8 +32,8 @@ extern "C" {
 #include <pthread.h>
 
 // Version
-#define PACKAGE_NAME "arm-miner"
-#define PACKAGE_VERSION "1.1"
+#define PACKAGE_NAME "\033[32mARM-MINER\033[0m"
+#define PACKAGE_VERSION "1"
 #define USER_AGENT PACKAGE_NAME "/" PACKAGE_VERSION
 // Author attribution. NOTICE (additional terms under GPLv3 section 7(b))
 // requires every copy and modified version to keep it in --version, --help,
