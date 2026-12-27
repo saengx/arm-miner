@@ -91,7 +91,7 @@ static void init_native_functions()
         return;
     }
 
-    applog(LOG_INFO, "กำลังใช้คำสั่ง ARM NEON โดยตรง");
+    applog(LOG_INFO, "\033[35mกำลังใช้คำสั่ง ARM NEON โดยตรง\033[0m");
     load_constants_native();
     native_available = true;
 }
