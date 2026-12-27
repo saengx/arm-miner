@@ -363,7 +363,7 @@ int main(int argc, char *argv[])
     print_startup_banner();
 
     if (!opt_quiet) {
-        applog(LOG_INFO, "\033[35m%d\033[0m" miner thread(s) configured, using '%s' algorithm",
+        applog(LOG_INFO, "\033[35m%d\033[0m miner thread(s) configured, using '%s' algorithm",
                opt_n_threads, algo_names[opt_algo]);
         int active_pool = miner_get_current_pool_index();
         if (!opt_benchmark && pools[active_pool].url[0]) {
