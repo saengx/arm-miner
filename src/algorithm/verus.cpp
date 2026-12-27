@@ -91,7 +91,7 @@ static void init_native_functions()
         return;
     }
 
-    applog(LOG_INFO, "Using pure ARM NEON Verus path");
+    applog(LOG_INFO, "กำลังใช้คำสั่ง ARM NEON โดยตรง");
     load_constants_native();
     native_available = true;
 }
